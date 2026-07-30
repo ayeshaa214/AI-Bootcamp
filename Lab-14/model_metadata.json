@@ -1,0 +1,25 @@
+{
+    "models": [
+        {
+            "version": "v1",
+            "random_state": 42,
+            "pickle_file": "model_v1.pkl",
+            "joblib_file": "model_v1.joblib",
+            "timestamp": "2026-07-27 11:56:32"
+        },
+        {
+            "version": "v2",
+            "random_state": 100,
+            "pickle_file": "model_v2.pkl",
+            "joblib_file": "model_v2.joblib",
+            "timestamp": "2026-07-27 11:56:33"
+        },
+        {
+            "version": "v3",
+            "random_state": 200,
+            "pickle_file": "model_v3.pkl",
+            "joblib_file": "model_v3.joblib",
+            "timestamp": "2026-07-27 11:56:33"
+        }
+    ]
+}
